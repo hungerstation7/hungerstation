@@ -388,7 +388,7 @@
    "items": [
     {
      "n": "Cardamom Tea",
-     "d": "Made with everyday/Olper powder milk/creamer",
+     "d": "Made with everyday/Olper or everyday powder milk/creamer",
      "p": 100,
      "e": "",
      "img": "images/p1794058369206.jpg",
@@ -408,6 +408,14 @@
      "p": 180,
      "e": "🍽️",
      "img": "images/p1794469909945.jpg",
+     "out": false
+    },
+    {
+     "n": "Desi Chai ",
+     "d": "Made with fresh milk, Patti, Special Mix! Choice of suger/Gurr",
+     "p": 120,
+     "e": "🍽️",
+     "img": "images/p1796197476087.jpg",
      "out": false
     }
    ]
