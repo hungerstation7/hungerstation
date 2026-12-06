@@ -14,7 +14,7 @@
      "p": 280,
      "e": "🍜",
      "img": "images/p1794057419888.jpg",
-     "out": false
+     "out": true
     },
     {
      "n": "Tandoori Chicken Paratha Roll",
@@ -110,6 +110,14 @@
      "p": 50,
      "e": "🍽️",
      "img": "images/p1795783993088.jpg",
+     "out": false
+    },
+    {
+     "n": "Chicken Macaroni ",
+     "d": "Very Tasty Chicken Macaroni with vegetables",
+     "p": 280,
+     "e": "🍽️",
+     "img": "images/p1796548327387.jpg",
      "out": false
     }
    ]
