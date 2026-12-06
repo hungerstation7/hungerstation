@@ -387,7 +387,7 @@
    "notice": "",
    "items": [
     {
-     "n": "Cardamom Tea",
+     "n": "Separate Tea",
      "d": "Made with everyday/Olper or everyday powder milk/creamer",
      "p": 100,
      "e": "",
@@ -397,9 +397,9 @@
     {
      "n": "Cappuccino",
      "d": "Made with Fresh Milk",
-     "p": 250,
+     "p": 200,
      "e": "🍽️",
-     "img": "images/p1794992697468.jpg",
+     "img": "images/p1796548011432.jpg",
      "out": false
     },
     {
@@ -411,11 +411,27 @@
      "out": false
     },
     {
-     "n": "Desi Chai ",
-     "d": "Made with fresh milk, Patti, Special Mix! Choice of suger/Gurr",
+     "n": "Tea-Karak Elachi",
+     "d": "Excellent Machine Made Karak Tea with Cardamom",
      "p": 120,
      "e": "🍽️",
      "img": "images/p1796197476087.jpg",
+     "out": false
+    },
+    {
+     "n": "Tea- Pink Kashmiri",
+     "d": "Excellent Machine Made Pink Kashmiri Tea",
+     "p": 150,
+     "e": "🍽️",
+     "img": "images/p1796548037536.jpg",
+     "out": false
+    },
+    {
+     "n": "New item",
+     "d": "",
+     "p": 0,
+     "e": "🍽️",
+     "img": "",
      "out": false
     }
    ]
