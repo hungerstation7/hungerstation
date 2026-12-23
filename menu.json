@@ -11,7 +11,7 @@
     {
      "n": "Chowmein",
      "d": "Stir-fried noodles with vegetables and chicken, tossed in a savoury sauce.",
-     "p": 280,
+     "p": 300,
      "e": "🍜",
      "img": "images/p1794057419888.jpg",
      "out": true
@@ -27,7 +27,7 @@
     {
      "n": "Tandoori Chicken Meal",
      "d": "One piece of tandoori chicken Tikka, 1 Paratha, vinegar Pickle, Special Dip  ",
-     "p": 260,
+     "p": 280,
      "e": "🍽️",
      "img": "images/p1794730005933.jpg",
      "out": false
@@ -67,7 +67,7 @@
     {
      "n": "Tandoori Pilau Kebab (single)",
      "d": "Good quantity of Pilau, 1 Shami Kebab, Chatni",
-     "p": 220,
+     "p": 250,
      "e": "🍽️",
      "img": "images/p1795586925113.jpg",
      "out": false
@@ -75,7 +75,7 @@
     {
      "n": "Tandoori Pilau Kebab (double)",
      "d": "Good quantity of Pilau, 2 Shami Kebab, Chatni",
-     "p": 260,
+     "p": 280,
      "e": "🍽️",
      "img": "images/p1795586938096.jpg",
      "out": false
@@ -83,7 +83,7 @@
     {
      "n": "Tandoori Pilau Tikka (single)",
      "d": "Good quantity of Pilau, 1 Tandoori chk piece, Chatni",
-     "p": 250,
+     "p": 300,
      "e": "🍽️",
      "img": "images/p1795586948574.jpg",
      "out": false
@@ -91,7 +91,7 @@
     {
      "n": "Tandoori Pilau Tikka (double)",
      "d": "Good quantity of Pilau, 2 Tandoori chk pieces, Chatni",
-     "p": 400,
+     "p": 450,
      "e": "🍽️",
      "img": "images/p1795586957196.jpg",
      "out": false
@@ -99,7 +99,7 @@
     {
      "n": "Tandoori Pilau Tikka & Kebab",
      "d": "Good quantity of Pilau, 1 Tandoori chk piece, 1 Shami Kebab, Chatni",
-     "p": 390,
+     "p": 410,
      "e": "🍽️",
      "img": "images/p1795586968538.jpg",
      "out": false
@@ -107,7 +107,7 @@
     {
      "n": "Shami Kebab",
      "d": "",
-     "p": 50,
+     "p": 60,
      "e": "🍽️",
      "img": "images/p1795783993088.jpg",
      "out": false
@@ -115,7 +115,7 @@
     {
      "n": "Chicken Macaroni ",
      "d": "Very Tasty Chicken Macaroni with vegetables",
-     "p": 280,
+     "p": 300,
      "e": "🍽️",
      "img": "images/p1796548327387.jpg",
      "out": false
@@ -267,7 +267,7 @@
     {
      "n": "Fruit Chaat",
      "d": "Fresh fruit tossed with a tangy, spiced chaat masala.",
-     "p": 230,
+     "p": 260,
      "e": "🍇",
      "img": "images/p1794058213844.jpg",
      "out": false
@@ -275,7 +275,7 @@
     {
      "n": "Gol Gappay",
      "d": "Crisp shells filled with spiced tangy water and chickpeas.",
-     "p": 190,
+     "p": 200,
      "e": "🧆",
      "img": "images/p1794058244089.jpg",
      "out": false
@@ -299,7 +299,7 @@
     {
      "n": "Paapri Chat",
      "d": "",
-     "p": 210,
+     "p": 220,
      "e": "🍽️",
      "img": "images/p1794061578807.jpg",
      "out": false
@@ -307,7 +307,7 @@
     {
      "n": "Chicken Bread",
      "d": "Very tender, fresh and tasty chicken bread",
-     "p": 180,
+     "p": 200,
      "e": "🍽️",
      "img": "images/p1794062907942.jpg",
      "out": false
@@ -315,7 +315,7 @@
     {
      "n": "Potato Wedges",
      "d": "100 grams",
-     "p": 150,
+     "p": 200,
      "e": "🍽️",
      "img": "images/p1794322434893.jpg",
      "out": false
@@ -331,7 +331,7 @@
     {
      "n": "Chana Chat with Yogurt",
      "d": "",
-     "p": 220,
+     "p": 240,
      "e": "🍽️",
      "img": "images/p1795790441381.jpg",
      "out": false
@@ -339,7 +339,7 @@
     {
      "n": "Chana Chat ",
      "d": "",
-     "p": 200,
+     "p": 220,
      "e": "🍽️",
      "img": "images/p1795790470590.jpg",
      "out": false
@@ -361,7 +361,7 @@
     {
      "n": "Chocolate Sundae ",
      "d": "",
-     "p": 260,
+     "p": 280,
      "e": "🍮",
      "img": "images/p1794066064347.jpg",
      "out": false
@@ -377,7 +377,7 @@
     {
      "n": "Pineapple Whip (Special)",
      "d": "Special",
-     "p": 250,
+     "p": 270,
      "e": "🥧",
      "img": "images/p1794066429728.jpg",
      "out": false
@@ -475,7 +475,7 @@
     {
      "n": "Half Tandoori Platter",
      "d": "Only on Pre order for next day",
-     "p": 1800,
+     "p": 1980,
      "e": "🍽️",
      "img": "images/p1794065190415.jpg",
      "out": false
@@ -483,7 +483,7 @@
     {
      "n": "Full Tandoori Platter",
      "d": "Only on Pre order for next day",
-     "p": 3200,
+     "p": 3570,
      "e": "🍽️",
      "img": "images/p1794065179299.jpg",
      "out": false
