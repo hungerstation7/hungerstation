@@ -525,15 +525,15 @@
    "items": [
     {
      "n": "Blue Mood",
-     "d": "",
+     "d": "A delightful fusion of juicy blueberry and sweet lychee, with a refreshing lemon twist and fizzy Sprite.",
      "p": 270,
      "e": "🍽️",
      "img": "images/p1794326129809.jpg",
-     "out": false
+     "out": true
     },
     {
      "n": "Fresh Mint Margarita",
-     "d": "",
+     "d": "A refreshing blend of zesty lemon and cool mint, crushed with ice to create a perfectly chilled, tangy and invigorating classic.",
      "p": 270,
      "e": "🍽️",
      "img": "images/p1794326167068.jpg",
@@ -541,7 +541,7 @@
     },
     {
      "n": "Peach Sunset",
-     "d": "",
+     "d": "A refreshing blend of sweet strawberry and juicy peach, balanced with fresh lemon and fizzy Sprite.",
      "p": 270,
      "e": "🍽️",
      "img": "images/p1794326183855.jpg",
@@ -549,7 +549,7 @@
     },
     {
      "n": "Orange Bloom",
-     "d": "",
+     "d": "A vibrant citrus cooler combining pulpy orange and fragrant lychee, finished with fresh lemon and sparkling Sprite.",
      "p": 270,
      "e": "🍽️",
      "img": "images/p1794729460224.jpg",
@@ -557,7 +557,7 @@
     },
     {
      "n": "Scarlet",
-     "d": "",
+     "d": "A crisp and refreshing combination of tangy green apple and sweet strawberry, blended with fresh lemon and sparkling Sprite.",
      "p": 270,
      "e": "🍽️",
      "img": "images/p1794729481805.jpg",
@@ -565,7 +565,7 @@
     },
     {
      "n": "Emerald Splash",
-     "d": "",
+     "d": "A striking blue refresher featuring blue curaçao and fruity peach, complemented by fresh lemon and sparkling Sprite.",
      "p": 270,
      "e": "🍽️",
      "img": "images/p1794729501468.jpg",
