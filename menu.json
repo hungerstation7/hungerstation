@@ -9,14 +9,6 @@
    "notice": "",
    "items": [
     {
-     "n": "Chowmein",
-     "d": "Stir-fried noodles with vegetables and chicken, tossed in a savoury sauce.",
-     "p": 300,
-     "e": "🍜",
-     "img": "images/p1794057419888.jpg",
-     "out": true
-    },
-    {
      "n": "Tandoori Chicken Paratha Roll",
      "d": "Tender, marinated chicken pieces grilled in the tandoor and rolled in Paratha with special chutney, sauce & masala",
      "p": 260,
@@ -225,32 +217,7 @@
   {
    "name": "Shakes",
    "notice": "",
-   "items": [
-    {
-     "n": "Ice Cream Shake",
-     "d": "",
-     "p": 0,
-     "e": "🥤",
-     "img": "",
-     "out": true
-    },
-    {
-     "n": "Special Dry Nuts & Honey Shake",
-     "d": "Special",
-     "p": 0,
-     "e": "🥛",
-     "img": "",
-     "out": true
-    },
-    {
-     "n": "Fresh Fruit Shake",
-     "d": "",
-     "p": 0,
-     "e": "🍓",
-     "img": "",
-     "out": true
-    }
-   ]
+   "items": []
   },
   {
    "name": "Refreshments",
@@ -457,14 +424,6 @@
      "e": "🍽️",
      "img": "images/p1796548037536.jpg",
      "out": false
-    },
-    {
-     "n": "New item",
-     "d": "",
-     "p": 0,
-     "e": "🍽️",
-     "img": "",
-     "out": false
     }
    ]
   },
@@ -549,7 +508,7 @@
      "out": false
     },
     {
-     "n": "Fresh Mint Margherita",
+     "n": "Fresh Mint Margarita",
      "d": "",
      "p": 270,
      "e": "🍽️",
@@ -629,7 +588,7 @@
      "d": "",
      "p": 0,
      "e": "🍽️",
-     "img": "",
+     "img": "images/p1798367528871.jpg",
      "out": false
     },
     {
@@ -637,7 +596,7 @@
      "d": "",
      "p": 0,
      "e": "🍽️",
-     "img": "",
+     "img": "images/p1798367544967.jpg",
      "out": false
     },
     {
@@ -645,7 +604,7 @@
      "d": "",
      "p": 0,
      "e": "🍽️",
-     "img": "",
+     "img": "images/p1798367561485.jpg",
      "out": false
     },
     {
@@ -653,7 +612,7 @@
      "d": "",
      "p": 0,
      "e": "🍽️",
-     "img": "",
+     "img": "images/p1798367758508.jpg",
      "out": false
     },
     {
@@ -669,7 +628,7 @@
      "d": "",
      "p": 300,
      "e": "🍽️",
-     "img": "",
+     "img": "images/p1798367780600.jpg",
      "out": false
     },
     {
@@ -677,7 +636,7 @@
      "d": "",
      "p": 350,
      "e": "🍽️",
-     "img": "",
+     "img": "images/p1798367790411.jpg",
      "out": false
     },
     {
