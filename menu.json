@@ -610,7 +610,7 @@
     {
      "n": "Chicken Chow Mein - 鸡肉炒面",
      "d": "",
-     "p": 0,
+     "p": 400,
      "e": "🍽️",
      "img": "images/p1798367528871.jpg",
      "out": false
@@ -618,7 +618,7 @@
     {
      "n": "Kung Pao Chicken - 宫保鸡丁",
      "d": "",
-     "p": 0,
+     "p": 450,
      "e": "🍽️",
      "img": "images/p1798367544967.jpg",
      "out": false
@@ -626,7 +626,7 @@
     {
      "n": "Tomato & Egg Stir-Fry - 西红柿炒鸡蛋",
      "d": "",
-     "p": 0,
+     "p": 350,
      "e": "🍽️",
      "img": "images/p1798367561485.jpg",
      "out": false
@@ -634,7 +634,7 @@
     {
      "n": "Chicken with Black Pepper Sauce - 黑椒鸡丁",
      "d": "",
-     "p": 0,
+     "p": 450,
      "e": "🍽️",
      "img": "images/p1798367758508.jpg",
      "out": false
@@ -642,7 +642,7 @@
     {
      "n": "Scallion Pancakes - 葱油饼 (Cōng Yóu Bǐng)",
      "d": "",
-     "p": 0,
+     "p": 200,
      "e": "🍽️",
      "img": "images/p1798356824898.jpg",
      "out": false
