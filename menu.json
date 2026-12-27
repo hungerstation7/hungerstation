@@ -145,7 +145,7 @@
     {
      "n": "Jacket Potato with Chicken",
      "d": "Baked potato loaded with seasoned chicken. Choose your sauce.",
-     "p": 370,
+     "p": 390,
      "e": "🥔",
      "img": "images/p1794058137286.jpg",
      "out": false
@@ -153,7 +153,7 @@
     {
      "n": "Jacket Potato without Chicken but loaded with cheese",
      "d": "Baked potato with a cheezy creamy, flavourful filling. Choose your sauce.",
-     "p": 280,
+     "p": 290,
      "e": "🥔",
      "img": "images/p1794062481942.jpg",
      "out": false
@@ -162,7 +162,7 @@
   },
   {
    "name": "🍨 Real Fruit Ice Cream",
-   "notice": "Note the Discounted Prices: One Scoop: Rs 130, Two Scoops: Rs 240 & Three Scoops: Rs 350",
+   "notice": "Note the Discounted Prices: One Scoop: Rs 130, Two Scoops: Rs 250 & Three Scoops: Rs 370",
    "items": [
     {
      "n": "Ice Cream Chocolate (Single) ",
@@ -257,18 +257,18 @@
     },
     {
      "n": "Samosa Chaat (Single)",
-     "d": "Crushed samosas topped with yogurt, chutneys and spices.",
+     "d": "Crushed samosa topped with yogurt, chutneys and spices.",
      "p": 140,
      "e": "🥟",
      "img": "images/p1794058258594.jpg",
      "out": false
     },
     {
-     "n": "Paapri Chat",
-     "d": "",
-     "p": 220,
+     "n": "Samosa Chaat (Double)",
+     "d": "Crushed samosas topped with yogurt, chutneys and spices.",
+     "p": 200,
      "e": "🍽️",
-     "img": "images/p1794061578807.jpg",
+     "img": "images/p1798375495818.jpg",
      "out": false
     },
     {
@@ -309,6 +309,14 @@
      "p": 220,
      "e": "🍽️",
      "img": "images/p1795790470590.jpg",
+     "out": false
+    },
+    {
+     "n": "Paapri Chat",
+     "d": "",
+     "p": 220,
+     "e": "🍽️",
+     "img": "images/p1798375554440.jpg",
      "out": false
     }
    ]
