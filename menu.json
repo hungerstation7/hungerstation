@@ -541,83 +541,191 @@
    "notice": "",
    "items": [
     {
-     "n": "Blue Lagoon",
+     "n": "Blue Mood",
      "d": "",
-     "p": 260,
+     "p": 270,
      "e": "🍽️",
      "img": "images/p1794326129809.jpg",
      "out": false
     },
     {
-     "n": "Blueberry Lemonade",
-     "d": "Blueberry Lemonade",
-     "p": 220,
-     "e": "🍽️",
-     "img": "images/p1794729416451.jpg",
-     "out": false
-    },
-    {
-     "n": "Fresh Mint Mojito",
+     "n": "Fresh Mint Margherita",
      "d": "",
-     "p": 230,
+     "p": 270,
      "e": "🍽️",
      "img": "images/p1794326167068.jpg",
      "out": false
     },
     {
-     "n": "Peach Paradise",
+     "n": "Peach Sunset",
      "d": "",
-     "p": 250,
+     "p": 270,
      "e": "🍽️",
      "img": "images/p1794326183855.jpg",
      "out": false
     },
     {
-     "n": "Desi Cooler",
-     "d": "Ilmi & Allu Bukhara Chatpata Drink ",
-     "p": 220,
-     "e": "🍽️",
-     "img": "images/p1794475466491.jpg",
-     "out": true
-    },
-    {
-     "n": "Orange Pulpy Mocktail",
+     "n": "Orange Bloom",
      "d": "",
-     "p": 250,
+     "p": 270,
      "e": "🍽️",
      "img": "images/p1794729460224.jpg",
      "out": false
     },
     {
-     "n": "Strawberry Crush",
+     "n": "Scarlet",
      "d": "",
-     "p": 250,
+     "p": 270,
      "e": "🍽️",
      "img": "images/p1794729481805.jpg",
      "out": false
     },
     {
-     "n": "Green Apple Mojito",
+     "n": "Emerald Splash",
      "d": "",
-     "p": 250,
+     "p": 270,
      "e": "🍽️",
      "img": "images/p1794729501468.jpg",
      "out": false
-    },
+    }
+   ]
+  },
+  {
+   "name": "Frappes",
+   "notice": "Chilled Creamy Milk Drinks",
+   "items": [
     {
-     "n": "Lychee Lych",
-     "d": "",
-     "p": 230,
+     "n": "Caramel Coffee Frappé",
+     "d": "A rich and creamy blended coffee with smooth caramel sweetness and a delicious caramel finish.",
+     "p": 400,
      "e": "🍽️",
-     "img": "images/p1794729520752.jpg",
+     "img": "images/p1798355009263.jpg",
      "out": false
     },
     {
-     "n": "Grape Blue Mood",
-     "d": "Sensational drink made with fresh grapes to boost your mood",
-     "p": 270,
+     "n": "Belgian Chocolate Frappé",
+     "d": "An indulgent, chocolate-rich blended drink made with cocoa and chocolate sauce, topped with creamy whipped cream.",
+     "p": 400,
      "e": "🍽️",
-     "img": "images/p1794807825002.jpg",
+     "img": "images/p1798355170402.jpg",
+     "out": false
+    },
+    {
+     "n": "Oreo Cookies & Cream Frappé",
+     "d": "A delicious blend of Oreo cookies, creamy vanilla ice cream and chilled milk, finished with whipped cream and chocolate drizzle.",
+     "p": 450,
+     "e": "🍽️",
+     "img": "images/p1798355198123.jpg",
+     "out": false
+    }
+   ]
+  },
+  {
+   "name": "Chinese Kitchen",
+   "notice": "",
+   "items": [
+    {
+     "n": "Chicken Chow Mein - 鸡肉炒面",
+     "d": "",
+     "p": 0,
+     "e": "🍽️",
+     "img": "",
+     "out": false
+    },
+    {
+     "n": "Kung Pao Chicken - 宫保鸡丁",
+     "d": "",
+     "p": 0,
+     "e": "🍽️",
+     "img": "",
+     "out": false
+    },
+    {
+     "n": "Tomato & Egg Stir-Fry - 西红柿炒鸡蛋",
+     "d": "",
+     "p": 0,
+     "e": "🍽️",
+     "img": "",
+     "out": false
+    },
+    {
+     "n": "Chicken with Black Pepper Sauce - 黑椒鸡丁",
+     "d": "",
+     "p": 0,
+     "e": "🍽️",
+     "img": "",
+     "out": false
+    },
+    {
+     "n": "Scallion Pancakes - 葱油饼 (Cōng Yóu Bǐng)",
+     "d": "",
+     "p": 0,
+     "e": "🍽️",
+     "img": "images/p1798356824898.jpg",
+     "out": false
+    },
+    {
+     "n": "Dessert: Chinese Sesame Balls - 芝麻球",
+     "d": "",
+     "p": 300,
+     "e": "🍽️",
+     "img": "",
+     "out": false
+    },
+    {
+     "n": "Dessert : Crispy Fried Banana - 炸香蕉",
+     "d": "",
+     "p": 350,
+     "e": "🍽️",
+     "img": "",
+     "out": false
+    },
+    {
+     "n": "Dessert: Coconut Milk Pudding - 椰奶布丁",
+     "d": "",
+     "p": 350,
+     "e": "🍽️",
+     "img": "images/p1798361023720.jpg",
+     "out": false
+    },
+    {
+     "n": "Egg Fried Rice - 蛋炒饭",
+     "d": "Serving: 300g ",
+     "p": 300,
+     "e": "🍽️",
+     "img": "images/p1798360854289.jpg",
+     "out": false
+    },
+    {
+     "n": "Chicken Fried Rice",
+     "d": "",
+     "p": 350,
+     "e": "🍽️",
+     "img": "images/p1798360835425.jpg",
+     "out": false
+    },
+    {
+     "n": "Vegetable Fried Rice ",
+     "d": "",
+     "p": 300,
+     "e": "🍽️",
+     "img": "images/p1798360939472.jpg",
+     "out": false
+    },
+    {
+     "n": "Chicken Corn Soup - 鸡茸玉米汤",
+     "d": "",
+     "p": 300,
+     "e": "🍽️",
+     "img": "images/p1798361132508.jpg",
+     "out": false
+    },
+    {
+     "n": "Tomato & Egg Stir-fry - 西红柿炒鸡蛋",
+     "d": "",
+     "p": 350,
+     "e": "🍽️",
+     "img": "images/p1798361187842.jpg",
      "out": false
     }
    ]
