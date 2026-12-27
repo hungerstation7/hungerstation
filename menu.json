@@ -609,7 +609,7 @@
    "items": [
     {
      "n": "Chicken Chow Mein - 鸡肉炒面",
-     "d": "",
+     "d": "Delicious stir-fried noodles with tender chicken, crunchy vegetables and a savory blend of Chinese sauces.",
      "p": 400,
      "e": "🍽️",
      "img": "images/p1798367528871.jpg",
@@ -617,23 +617,15 @@
     },
     {
      "n": "Kung Pao Chicken - 宫保鸡丁",
-     "d": "",
+     "d": "Tender chicken stir-fried with crunchy peanuts, capsicum, onions and dried chilies in a delicious sweet, tangy and mildly spicy Chinese sauce.",
      "p": 450,
      "e": "🍽️",
      "img": "images/p1798367544967.jpg",
      "out": false
     },
     {
-     "n": "Tomato & Egg Stir-Fry - 西红柿炒鸡蛋",
-     "d": "",
-     "p": 350,
-     "e": "🍽️",
-     "img": "images/p1798367561485.jpg",
-     "out": false
-    },
-    {
      "n": "Chicken with Black Pepper Sauce - 黑椒鸡丁",
-     "d": "",
+     "d": "Juicy chicken cooked with capsicum and onions in a rich, savory black pepper sauce with aromatic Chinese seasonings.",
      "p": 450,
      "e": "🍽️",
      "img": "images/p1798367758508.jpg",
@@ -641,7 +633,7 @@
     },
     {
      "n": "Scallion Pancakes - 葱油饼 (Cōng Yóu Bǐng)",
-     "d": "",
+     "d": "Crispy, golden layered pancakes infused with fresh spring onions, offering a deliciously savory bite.",
      "p": 200,
      "e": "🍽️",
      "img": "images/p1798356824898.jpg",
@@ -649,7 +641,7 @@
     },
     {
      "n": "Dessert: Chinese Sesame Balls - 芝麻球",
-     "d": "",
+     "d": "Golden, crispy sesame-coated rice balls with a soft, chewy exterior and delicious sweet filling.",
      "p": 300,
      "e": "🍽️",
      "img": "images/p1798367780600.jpg",
@@ -657,7 +649,7 @@
     },
     {
      "n": "Dessert : Crispy Fried Banana - 炸香蕉",
-     "d": "",
+     "d": "Sweet banana pieces coated in a light, crispy golden batter, served warm for a delightful dessert.",
      "p": 350,
      "e": "🍽️",
      "img": "images/p1798367790411.jpg",
@@ -665,7 +657,7 @@
     },
     {
      "n": "Dessert: Coconut Milk Pudding - 椰奶布丁",
-     "d": "",
+     "d": "A smooth, silky and delicate coconut dessert with a naturally sweet flavor, served chilled.",
      "p": 350,
      "e": "🍽️",
      "img": "images/p1798361023720.jpg",
@@ -673,7 +665,7 @@
     },
     {
      "n": "Egg Fried Rice - 蛋炒饭",
-     "d": "Serving: 300g ",
+     "d": "Light and flavorful fried rice tossed with scrambled eggs, spring onions, garlic and classic Chinese seasonings.",
      "p": 300,
      "e": "🍽️",
      "img": "images/p1798360854289.jpg",
@@ -681,7 +673,7 @@
     },
     {
      "n": "Chicken Fried Rice",
-     "d": "",
+     "d": "Fluffy fried rice tossed with tender chicken, fresh vegetables, egg, spring onions and authentic Chinese seasonings.",
      "p": 350,
      "e": "🍽️",
      "img": "images/p1798360835425.jpg",
@@ -689,7 +681,7 @@
     },
     {
      "n": "Vegetable Fried Rice ",
-     "d": "",
+     "d": "Fragrant rice stir-fried with fresh seasonal vegetables, egg, spring onions and traditional Chinese sauces.",
      "p": 300,
      "e": "🍽️",
      "img": "images/p1798360939472.jpg",
@@ -697,7 +689,7 @@
     },
     {
      "n": "Chicken Corn Soup - 鸡茸玉米汤",
-     "d": "",
+     "d": "A warm, creamy-textured Chinese soup with shredded chicken, sweet corn, egg ribbons and delicate seasoning.",
      "p": 300,
      "e": "🍽️",
      "img": "images/p1798361132508.jpg",
@@ -705,7 +697,7 @@
     },
     {
      "n": "Tomato & Egg Stir-fry - 西红柿炒鸡蛋",
-     "d": "",
+     "d": "A comforting Chinese classic featuring soft scrambled eggs and juicy tomatoes cooked together in a light, savory sauce.",
      "p": 350,
      "e": "🍽️",
      "img": "images/p1798361187842.jpg",
