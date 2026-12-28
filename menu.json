@@ -604,8 +604,8 @@
    ]
   },
   {
-   "name": "Chinese Corner ",
-   "notice": "",
+   "name": "Chinese Food Corner - 中国美食角 (Zhōng Guó Měi Shí Jiǎo)",
+   "notice": "Discover bold Chinese flavors at Hunger Station! From sizzling chicken specialties and flavorful fried rice to delicious noodles, signature soups, crispy snacks, and tempting desserts, every dish is freshly prepared to deliver a satisfying taste experience. Big flavors. Fresh ingredients. Unforgettable taste!",
    "items": [
     {
      "n": "Chicken Chow Mein - 鸡肉炒面",
@@ -664,7 +664,7 @@
      "out": false
     },
     {
-     "n": "Egg Fried Rice - 蛋炒饭",
+     "n": "Egg Fried Rice - 蛋炒饭 ",
      "d": "Light and flavorful fried rice tossed with scrambled eggs, spring onions, garlic and classic Chinese seasonings.",
      "p": 300,
      "e": "🍽️",
@@ -672,7 +672,7 @@
      "out": false
     },
     {
-     "n": "Chicken Fried Rice",
+     "n": "Chicken Fried Rice - 鸡肉炒饭 (Jī Ròu Chǎo Fàn)",
      "d": "Fluffy fried rice tossed with tender chicken, fresh vegetables, egg, spring onions and authentic Chinese seasonings.",
      "p": 350,
      "e": "🍽️",
@@ -680,7 +680,7 @@
      "out": false
     },
     {
-     "n": "Vegetable Fried Rice ",
+     "n": "Vegetable Fried Rice - 素炒饭 (Sù Chǎo Fàn)",
      "d": "Fragrant rice stir-fried with fresh seasonal vegetables, egg, spring onions and traditional Chinese sauces.",
      "p": 300,
      "e": "🍽️",
